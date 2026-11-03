@@ -46,8 +46,11 @@ cd champions-of-norrath
 Alternatively, use **Code → Download ZIP** on the GitHub repository page and
 extract the archive. In decompdecomp, choose **New project → Open a saved
 project**, then select the cloned or extracted project folder. Provide your own
-matching copy of the game when prompted. You can also open this checkout's
-`progress/` folder, which contains this README and `decompdecomp.json`.
+matching copy of the game when prompted. Select the checkout root, which contains
+this README and `decompdecomp.json`.
+
+The [recovery notes](unlisted/README.md) explain the restored shared header, archived
+sources outside the saved layout, and missing source files in the older snapshot.
 
 The progress data contains a game fingerprint (SHA-1), compiler settings,
 function source, and project notes—not the game itself. Do not commit or share
