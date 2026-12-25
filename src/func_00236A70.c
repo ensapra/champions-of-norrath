@@ -13,17 +13,15 @@ void func_00236A70(Obj *a, Item **list) {
     Item **p;
     Item *it;
     if ((a->f3CC == 0 && a->f3C8 == 0 && a->mode == 0x15) || (s16)a->mode == 0x16 || (s16)a->mode == 0x17) {
-        p = list;
-        it = *p;
-        if (it) {
+        if (*(Item *volatile *)list) {
+            p = list;
             do {
-                p++;
+                it = *p++;
                 if (it->flags & 0x20) {
                     func_001CE218(it, a, 100000, 0, 0, 0x100041, 0, 0, (f32)a->px, (f32)a->py);
                     a->f3CC = 1;
                 }
-                it = *p;
-            } while (it);
+            } while (*(Item *volatile *)p);
         }
     }
 }

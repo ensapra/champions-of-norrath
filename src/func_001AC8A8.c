@@ -17,8 +17,7 @@ void func_001B6730(s32 id, s32 slot, Ent74b *e, s32 a, s32 b, s32 c);
 
 void func_001AC8A8(s32 id) {
     Ent74b *e = &D_00427288[id];
-    Sub34 *sub = &e->sub;
-    Slot5DB0 *s = &D_00408600[sub->slot];
+    Slot5DB0 *s = &D_00408600[D_00427288[id].sub.slot];
     if (e->sub.state != 2) {
         ovl_ntgui2_func_001B3200(s, e);
         func_001B33D0(s, e);
@@ -26,5 +25,5 @@ void func_001AC8A8(s32 id) {
             return;
         }
     }
-    func_001B6730(id, sub->slot, e, -2, 1, 0);
+    func_001B6730(id, D_00427288[id].sub.slot, e, -2, 1, 0);
 }

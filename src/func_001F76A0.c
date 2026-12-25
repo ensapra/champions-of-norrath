@@ -29,10 +29,10 @@ typedef struct {
     s32 n3C0;
 } Obj;
 extern char D_0042B718[], D_0044E0D0[];
-extern f32 D_00480ED0, D_00480ED4;
+extern const f32 D_00480ED0, D_00480ED4;
 extern s32 D_004844A4;
 extern void ovl_ntgui2_func_00108E58(Obj *, Copy12 *, s16, void *, s32, f32);
-extern void func_001092F0(Obj *, s32, s64, f32, f32, f32, f32, f32);
+extern void func_001092F0(Obj *, f32, f32, f32, f32, f32, s32);
 extern void func_001438A0(Obj *);
 extern void func_001637A8(void *);
 extern void func_00163830(void *, s32, s32);
@@ -42,12 +42,12 @@ void func_001F76A0(Obj *o, Copy12 *p, s16 ang, s32 k) {
     Copy12 v;
     v = *p;
     ovl_ntgui2_func_00108E58(o, &v, ang, D_0042B718, k, 10.0f);
+    o->p48 = D_0044E0D0;
     o->s28 = 0x19;
-    o->flags |= (u64)0x8001 << 18;
     o->f1C = 25.0f;
     o->e0 = D_00480ED0;
     o->f8 = D_004844A4;
-    o->p48 = D_0044E0D0;
+    o->flags |= (u64)0x8001 << 18;
     o->n3C0 = 0;
     o->b0 = 0;
     o->a8 = 0;
@@ -55,7 +55,7 @@ void func_001F76A0(Obj *o, Copy12 *p, s16 ang, s32 k) {
     o->ec = 0;
     o->s23C = 0;
     o->f100 = 0;
-    func_001092F0(o, 1, o->flags, D_00480ED4, D_00480ED0, 1.0f, 1.0f, 1.0f);
+    func_001092F0(o, D_00480ED4, D_00480ED0, 1.0f, 1.0f, 1.0f, 1);
     func_001637A8(o->b120);
     func_00163830(o->b120, *(s32 *)(o->p24 + 0x1C), 1);
     func_001438A0(o);

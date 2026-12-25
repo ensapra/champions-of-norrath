@@ -14,14 +14,13 @@ s32 func_00304168(s8 *a, s8 *b)
     if (c1 == 0) goto done;
     c2 = *b;
     if (TL(c1) != TL(c2)) goto done;
-    a++;
     for (;;) {
+        a++;
         b++;
         d1 = *a;
         if (d1 == 0) goto done;
         d2 = *b;
         if (TL(d1) != TL(d2)) goto done;
-        a++;
     }
 done:
     return TL(*(u8 *)a) - TL(*(u8 *)b);

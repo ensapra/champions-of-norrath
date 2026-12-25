@@ -10,35 +10,28 @@ typedef struct {
 extern s8 D_004844AC;
 
 s32 func_00172AB8(Font *f, s8 *s, s32 n) {
-    s16 prev = -1;
+    s32 prev = -1;
     s32 w = 0;
     if (n != 0) {
         if (*s != 0) {
             Glyph *gs = f->glyphs;
             do {
                 s16 g = f->map[(u8)*s];
-                s32 off = g * 16;
                 if (g <= 0) {
                     w += gs->w * 16;
                 } else {
-                    s16 kn = *(s16 *)((char *)gs + off + 0xE);
+                    s32 kn = gs[g].kern;
                     if (kn >= 0) {
-                        Kern *k = &f->kerns[kn];
-                        if (k->id == g) {
-                            u16 *q = &k->id;
-                            while (1) {
-                                q += 3;
-                                if (k->prev == (u16)prev) {
-                                    if (D_004844AC) w += k->adv * 16;
-                                    else w += k->adv * 8;
-                                    break;
-                                }
-                                k++;
-                                if (*q != g) break;
+                        while (f->kerns[kn].id == g) {
+                            if (f->kerns[kn].prev == prev) {
+                                if (D_004844AC) w += f->kerns[kn].adv * 16;
+                                else w += f->kerns[kn].adv * 8;
+                                break;
                             }
+                            kn++;
                         }
                     }
-                    w += *(s16 *)((char *)gs + off + 0xC) * 16;
+                    w += gs[g].w * 16;
                 }
                 n--;
                 prev = g;
