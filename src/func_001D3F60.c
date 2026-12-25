@@ -7,7 +7,7 @@ extern s8 D_007D35E8[];
 extern char D_00485090[];
 extern s32 func_00304640(void *, s32);
 extern s32 func_00191490(void *, s32, void *, s32);
-extern s32 func_00304CFC(s8 *);
+extern s32 func_00304CFC(s8 *) __attribute__((pure));
 extern void func_001D3DB0(void);
 void func_001D4048(void);
 void func_001D4060(s32 x);
@@ -20,9 +20,9 @@ s8 *func_001D3F60(s32 n, s32 *out)
   {
     do
     {
-      s32 len = func_00304CFC(p);
       if (i == n)
       {
+        s32 len = func_00304CFC(p);
         *out = p[len + 1];
         return p;
       }
