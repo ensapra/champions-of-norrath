@@ -24220,8 +24220,8 @@
   },
   "func_0018FD18": {
    "vram": 1637656,
-   "best_score": 2033,
-   "best_by": "Jan222.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0018FDB0": {
    "vram": 1637808,
@@ -24265,8 +24265,8 @@
   },
   "func_00190328": {
    "vram": 1639208,
-   "best_score": 1510,
-   "best_by": "autopilot"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001903E0": {
    "vram": 1639392,
@@ -27945,8 +27945,8 @@
   },
   "func_001B47E8": {
    "vram": 1787880,
-   "best_score": 1992,
-   "best_by": "claude-opus-5-5-high-2"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001B4868": {
    "vram": 1788008,
@@ -28910,8 +28910,8 @@
   },
   "func_001C7508": {
    "vram": 1864968,
-   "best_score": 1543,
-   "best_by": "claude-opus-low-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001C75B0": {
    "vram": 1865136,
@@ -33510,8 +33510,8 @@
   },
   "func_0024C5F8": {
    "vram": 2409976,
-   "best_score": 1585,
-   "best_by": "codex-gpt-6-luna-5"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0024C6A8": {
    "vram": 2410152,
@@ -39860,8 +39860,8 @@
   },
   "func_002D43E8": {
    "vram": 2966504,
-   "best_score": 1595,
-   "best_by": "autopilot"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002D4498": {
    "vram": 2966680,
@@ -44060,8 +44060,8 @@
   },
   "func_002FFA40": {
    "vram": 3144256,
-   "best_score": 990,
-   "best_by": "opencode-3"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002FFAF8": {
    "vram": 3144440,
@@ -44790,8 +44790,8 @@
   },
   "func_0030C770": {
    "vram": 3196784,
-   "best_score": 2314,
-   "best_by": "opencode-nemotron-3.5-lightning-f-7"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0030C828": {
    "vram": 3196968,
@@ -48146,6 +48146,21 @@
   "func_0031B4F8": {
    "vram": 3257592,
    "matched_by": "autopilot",
+   "readable": false
+  },
+  "func_00143170": {
+   "vram": 1323376,
+   "matched_by": "brendongl",
+   "readable": false
+  },
+  "func_00143928": {
+   "vram": 1325352,
+   "matched_by": "brendongl",
+   "readable": false
+  },
+  "func_001440E0": {
+   "vram": 1327328,
+   "matched_by": "brendongl",
    "readable": false
   }
  },
