@@ -1,6 +1,6 @@
 #define F(p,t,o) (*(t*)((char*)(p)+(o)))
 typedef struct __attribute__((packed,aligned(4))){u64 a;s32 b;}P12;
-void func_00153FD0(void *, P12 *, s32, s32);
+void *func_00153FD0(void *, P12 *, s32, s32);
 void func_00143830(void *);
 extern char D_0044A300[];
 

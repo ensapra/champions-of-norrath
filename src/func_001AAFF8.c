@@ -18,11 +18,11 @@ Big *func_001AAFF8(s32 ctx, Big *b, s32 n) {
     xe = x + b->wds;
     n &= 0x1f;
     if (n) {
-        s32 k0 = 32 - n;
+        k = 32 - n;
         z = 0;
         do {
             *x1++ = (*x << n) | z;
-            z = *x++ >> k0;
+            z = *x++ >> k;
         } while (x < xe);
         if ((*x1 = z) != 0) k1++;
     } else {

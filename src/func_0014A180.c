@@ -64,9 +64,14 @@ void func_0014A180(O *o, u32 *src, u32 n, u32 cnt)
     {
       func_0011B9E0(old);
     }
-    o->f88C = 1;
-    o->f890 = 1;
-    o->p870 = nw;
-    o->f874 = (o->f878 += n);
+    {
+      volatile O *state = o;
+      s32 count = o->f878 + n;
+      state->f890 = 1;
+      state->p870 = nw;
+      state->f874 = count;
+      state->f878 = count;
+      state->f88C = 1;
+    }
   }
 }

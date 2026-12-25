@@ -18,16 +18,19 @@ typedef struct {
 } Obj_154658;
 
 extern char D_0044D018[];
-void func_001411F0(Obj_154658 *, Vec3_154658, s32, s32);
+Obj_154658 *func_001411F0(Obj_154658 *, Vec3_154658, s32, s32);
 void func_00143630(Obj_154658 *);
 void func_00143830(Obj_154658 *);
 
 void func_00154658(Obj_154658 *p, Vec3_154658 v, s32 a2, s32 a3, s64 a4, s32 a5, Blk48_154658 *b) {
     s32 t;
+    s32 flags;
     func_001411F0(p, v, 0, 0);
-    p->unk48 = D_0044D018;
-    t = p->flags;
-    p->flags = t | 0x5809;
+    t = (s32)D_0044D018;
+    p->unk48 = (void *)t;
+    flags = p->flags;
+    flags |= 0x5809;
+    p->flags = flags;
     func_00143630(p);
     p->unk140 = a5 | 1;
     p->unk1C = 4.0f;

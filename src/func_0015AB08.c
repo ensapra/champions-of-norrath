@@ -1,7 +1,7 @@
 typedef struct { f32 x, y, z; } V3;
 typedef struct { f32 x, y, z, w; } V4;
 typedef struct { f32 s; char p[0xC]; V3 pos; } Obj;
-extern void mat3x3_mul_vec3(V3 *, void *, V3 *);
+extern V3 *mat3x3_mul_vec3(V3 *, void *, V3 *);
 void func_0015AB08(Obj *o, V3 *b, V3 *c, V3 *d, V3 *e) {
     V4 L[4];
     V3 *r = (V3 *)&L[2];

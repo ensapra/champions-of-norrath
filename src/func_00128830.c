@@ -9,6 +9,8 @@ inline void *operator new(unsigned int, void *p) throw() { return p; }
 
 struct Tri { s32 x, y, z; };
 
+enum BombletState { BOMBLET_IDLE = 0 };
+
 struct Obj {
     s32 a, b, c;
     s32 d;
@@ -16,12 +18,12 @@ struct Obj {
     f32 g, h;
     s32 i;
     u8 j, k;
-    s32 *l;
+    u32 l;
     f32 m;
-    void *n;
+    BombletState n;
     u16 o;
     f32 p, q;
-    s32 r;
+    void *r;
     void *vt;
     Tri t;
     u8 b58, b59;
@@ -41,13 +43,19 @@ struct Obj {
         j = src.j;
         k = src.k;
         vt = D_004493A0;
-        m = src.m;
-        p = src.p;
-        l = src.l;
-        q = src.q;
-        n = src.n;
-        o = src.o;
-        r = src.r;
+        {
+            u32 value = src.l;
+            BombletState state = src.n;
+            u16 flags = src.o;
+            void *owner = src.r;
+            m = src.m;
+            p = src.p;
+            l = value;
+            n = state;
+            o = flags;
+            q = src.q;
+            r = owner;
+        }
         t = src.t;
         b58 = src.b58;
         b59 = src.b59;

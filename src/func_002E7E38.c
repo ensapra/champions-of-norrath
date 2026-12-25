@@ -9,13 +9,13 @@ typedef struct
 typedef struct 
 {
   Hdr h;
-  s32 f10;
+  volatile s32 f10;
   char p14[8];
-  s32 f1C;
-  s32 f20;
-  s32 f24;
+  volatile s32 f1C;
+  volatile s32 f20;
+  volatile s32 f24;
   char p28[0x14];
-  s16 f3C;
+  volatile s16 f3C;
   char p3E[0x2A];
 } Ent;
 typedef struct 
@@ -23,7 +23,7 @@ typedef struct
   char p0[0x44];
   s32 count;
   char p48[0x20];
-  s32 f68;
+  volatile s32 f68;
   char p6C[0x45C];
   Ent ent[1];
 } Tbl;
@@ -53,9 +53,10 @@ s32 func_002E7E38(Hdr *arg0)
     e = &D_008EBDD8.ent[i];
     e->h = *arg0;
     e->f1C = 1;
-    e->f10 = (e->f20 = 0);
+    e->f10 = 0;
     D_008EBDD8.f68 = 1;
     e->f3C = 0;
+    e->f20 = 0;
     e->f24 = 0;
     return 0;
   }
