@@ -12,16 +12,18 @@ void func_002D70D0(char *, ...);
 char *func_001910E0(char *name)
 {
     char *p;
-    char c;
+    u8 c;
+    char ch;
     func_00303EB8(D_00790FA0, D_00463FD0, name);
     p = D_00790FA0 + 7;
     goto test;
 body:
-    c = *(volatile u8 *)p;
-    *p = toupper(c);
+    *p = toupper((char)c);
     p++;
 test:
-    if (*p) goto body;
+    ch = *p;
+    c = *(u8 *)p;
+    if (ch) goto body;
     func_002D70D0(D_00463FE8, D_00790FA0);
     return D_00790FA0;
 }
