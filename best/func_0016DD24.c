@@ -1,1 +1,0 @@
-typedef struct {u8 p[0x980];s32 *a;s32 b,c;u8 q[0x9c4-0x98c];s32 n,x,y;} G;s32 func_0014CF0C(s32,s32,s32);void func_0016DD24(G*g){s32 i=0,v=(g->x*g->b)/4096;while(i<g->n){func_0014CF0C(g->a[i],g->b,v);i++;}}
