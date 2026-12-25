@@ -1,7 +1,7 @@
 struct __attribute__((packed,aligned(4))) V12 {u64 a;u32 b;};
 struct VT { s16 off; s16 pad; s32 (*fn)(void *, void *, void *, void *); };
 struct Obj { char p0[0x10]; struct V12 pos; char p1[0x1C]; u16 h38; char p2[0xE]; char *vt; };
-struct Arg { s32 f0, f4, f8; s32 fC, f10, f14; u16 f18; };
+struct Arg { s32 f0, f4, f8; s32 fC, f10, f14; s32 f18; };
 void func_00138758(s32, s32, s32 *);
 void func_00138900(void *, s32);
 void func_00143630(void *);
@@ -13,7 +13,7 @@ s32 func_00138E00(s32 arg0, struct Arg *arg1) {
     s32 sp120[4];
     f32 sp130[4];
     struct V12 sp140;
-    u16 sp150;
+    s32 sp150;
     struct Obj *a, *b;
     struct VT *v;
     f32 *p;

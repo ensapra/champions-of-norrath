@@ -29,20 +29,14 @@ reset:
             c = *(s32 *)(a + 0xFC);
             if (c < 50) {
                 D_004804C4 = 4;
-                ret = key;
             } else if (c < 100) {
                 D_004804C4 = 2;
-                ret = key;
             } else if (c < 150) {
-                goto one;
-            } else {
-                ret = key;
-                if (c < 200) {
-one:
-                    ret = key;
-                    D_004804C4 = 1;
-                }
+                D_004804C4 = 1;
+            } else if (c < 200) {
+                D_004804C4 = 1;
             }
+            ret = key;
         }
     }
     D_004804B8 = key;

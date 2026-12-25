@@ -4,10 +4,10 @@ extern char D_00700080[];
 extern char D_00780080[];
 
 void func_00181438(E *t) {
-    s32 i, i4, j;
-    for (i = 0, i4 = 0; i < 4; i++, i4 += 4) {
-        E *e = &t[i4];
-        for (j = 3; j >= 0; j--, e++) {
+    s32 i, j;
+    for (i = 0; i < 4; i++) {
+        for (j = 0; j < 4; j++) {
+            E *e = &t[i * 4 + j];
             N *first = e->head;
             if (first) {
                 N *node = first;
