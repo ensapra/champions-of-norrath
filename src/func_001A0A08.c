@@ -53,15 +53,16 @@ void func_001A0A08(A *a) {
         i1 = 0;
         t = a->fC;
         if (t) {
+            s32 block, nextBlock;
             p = t;
-            cur = *p;
-            if (cur) {
+            block = *p;
+            if (block) {
                 do {
-                    func_001A0920(cur, &buf, &i0, &i1);
+                    func_001A0920(block, &buf, &i0, &i1);
                     p++;
-                    next = *p;
-                    cur = next;
-                } while (next);
+                    nextBlock = *p;
+                    block = nextBlock;
+                } while (nextBlock);
             }
         } else {
             func_001A0920(a->f8, &buf, &i0, &i1);
