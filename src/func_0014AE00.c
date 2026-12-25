@@ -2,7 +2,8 @@ typedef struct { u8 pad0[0x4EC]; s32 cur; u8 pad1[0x910-0x4F0]; u32 *buf[2]; u8 
 s32 func_0016FEAC(void *, s32);
 s32 func_00170894(s32, s32, u16, s32);
 s64 func_0014AE00(Obj *o) {
-    u32 **slot = &o->buf[o->cur];
+    s32 offset = o->cur * sizeof(*o->buf) + 0x910;
+    u32 **slot = (u32 **)((u8 *)o + offset);
     s32 t = o->n * 2;
     o->b = t + 6;
     o->a = t + 8;

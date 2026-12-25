@@ -17,7 +17,7 @@ u8 D_00486004;
 void func_0018CE88(void);
 void func_00191648(void (*)(void));
 s32 func_0026FA88(s32, s32);
-s32 func_001671F8(char *, u8);
+s32 func_001671F8(char *);
 void func_001D3AB0(char *, s32);
 void func_001911F8(s32);
 short func_00191180(void);
@@ -35,7 +35,7 @@ void func_001C9828(void)
   D_00484BDD = 1;
   D_00484AF8 = 0;
   D_00486AF0 = 0;
-  D_00486008 = func_001671F8(D_0046C2D0, b);
+  D_00486008 = func_001671F8(D_0046C2D0);
   D_00486002 = 1;
   D_00486003 = 0;
   D_00486004 = 0;

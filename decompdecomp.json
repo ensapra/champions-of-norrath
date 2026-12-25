@@ -4015,8 +4015,8 @@
   },
   "func_0010D778": {
    "vram": 1103736,
-   "best_score": 80,
-   "best_by": "opencode-big-pickle-7"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0010D870": {
    "vram": 1103984,
@@ -13310,8 +13310,8 @@
   },
   "func_0014AE00": {
    "vram": 1355264,
-   "best_score": 120,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0014AEDC": {
    "vram": 1355484,
@@ -25580,8 +25580,8 @@
   },
   "func_0019AC24": {
    "vram": 1682468,
-   "best_score": 65,
-   "best_by": "claude-opus-5-5-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0019ACE4": {
    "vram": 1682660,
@@ -29055,8 +29055,8 @@
   },
   "func_001C9828": {
    "vram": 1873960,
-   "best_score": 110,
-   "best_by": "permuter"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001C98F0": {
    "vram": 1874160,
@@ -29250,8 +29250,8 @@
   },
   "func_001D0A88": {
    "vram": 1903240,
-   "best_score": 120,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001D0B60": {
    "vram": 1903456,
@@ -31285,8 +31285,8 @@
   },
   "func_00212520": {
    "vram": 2172192,
-   "best_score": 110,
-   "best_by": "Jan22.claude-opus-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00212618": {
    "vram": 2172440,
@@ -31420,8 +31420,8 @@
   },
   "func_00215BE8": {
    "vram": 2186216,
-   "best_score": 100,
-   "best_by": "Jan22.claude-opus-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00215CD8": {
    "vram": 2186456,
@@ -37045,8 +37045,8 @@
   },
   "func_002A4670": {
    "vram": 2770544,
-   "best_score": 90,
-   "best_by": "Jan222.claude-opus-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002A4750": {
    "vram": 2770768,
@@ -39400,8 +39400,8 @@
   },
   "func_002CFD78": {
    "vram": 2948472,
-   "best_score": 100,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002CFE98": {
    "vram": 2948760,
@@ -43025,8 +43025,8 @@
   },
   "func_002ED9E0": {
    "vram": 3070432,
-   "best_score": 80,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002EDAB8": {
    "vram": 3070648,

@@ -3,7 +3,7 @@ f32 func_0015A100(s32);
 s32 func_0017D348(s32, s32, s32);
 void func_00143878(void *);
 extern s32 D_004844A0;
-extern f32 D_00481594;
+extern const f32 D_00481594;
 typedef struct {
     char pad0[0xC];
     s32 flags;
