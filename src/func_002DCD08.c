@@ -27,12 +27,10 @@ s32 func_002DCD08(s32 arg0) {
             return 0xFFFEFFFC;
         }
         D_008E1E80 = arg0;
-        if (func_002D8270(&D_008E2080, 0xA, 0, &D_008E1E80, 4, &D_008E1E80, 4, 0, 0) >= 0) {
-            return D_008E1E80;
+        if (func_002D8270(&D_008E2080, 0xA, 0, &D_008E1E80, 4, &D_008E1E80, 4, 0, 0) < 0) {
+            return 0xFFFEFFFF;
         }
-        var_2 = 0xFFFEFFFF;
-        /* Duplicate return node #7. Try simplifying control flow for better match */
-        return var_2;
+        return D_008E1E80;
     }
     return var_2;
 }
