@@ -10,9 +10,7 @@ void func_00191878(s32);
 void func_001919A0(s32, u64);
 void ovl_ntgui2_func_00191830(s32);
 
-void func_001867A0(s32 a, E *b, s64 c, s64 d) {
-    u64 hc = c << 32;
-    u64 hd = d << 32;
+void func_001867A0(s32 a, E *b, u32 c, u32 d) {
     U u;
     s32 t, v, w, x;
     func_001916D0(a, 0);
@@ -21,10 +19,10 @@ void func_001867A0(s32 a, E *b, s64 c, s64 d) {
     u.w[1] = 0x4410;
     func_00191860(a, u.q);
     func_001919A0(a, 0x46);
-    func_001919A0(a, hc >> 32);
+    func_001919A0(a, c);
     t = b->a; v = b->b; w = b->c; x = b->d;
-    func_001919A0(a, (u64)(t + 0x6c00) | ((u64)(v + 0x7200) << 16) | hd);
-    func_001919A0(a, (u64)(t + w + 0x6c00) | ((u64)(v + x + 0x7200) << 16) | hd);
+    func_001919A0(a, (u64)(t + 0x6c00) | ((u64)(v + 0x7200) << 16) | ((u64)d << 32));
+    func_001919A0(a, (u64)(t + w + 0x6c00) | ((u64)(v + x + 0x7200) << 16) | ((u64)d << 32));
     func_00191878(a);
     ovl_ntgui2_func_00191830(a);
     func_00191678(a);

@@ -1,9 +1,9 @@
 s32 func_0024ADB8(s32);
 void func_0024F5B8(s32, f32);
-extern f32 D_00482010;
+extern volatile f32 D_00482010;
 extern f32 D_00482014;
-extern f32 D_00482018;
-extern f32 D_0048201C;
+extern volatile f32 D_00482018;
+extern volatile f32 D_0048201C;
 extern f32 D_00485934;
 extern volatile f32 D_0048593C;
 extern volatile f32 D_00485968;
@@ -37,7 +37,7 @@ void func_0024B710(void) {
     if (v != old) {
         if (func_0024ADB8(0) & 0x20) {
             fp = func_0024F5B8;
-            fp(0, D_0048593C * D_00485934 * 0.46875f);
+            fp(0, *(f32 *)&D_0048593C * D_00485934 * 0.46875f);
         }
     }
 }
