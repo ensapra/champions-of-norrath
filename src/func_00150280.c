@@ -1,8 +1,8 @@
 struct Vec3 { f32 x, y, z; Vec3() {} };
 extern "C" {
 extern char D_00448A70[];
-extern f32 D_0047FDB4;
-void func_001411F0(void *, Vec3, s32, s32);
+extern const f32 D_0047FDB4;
+void *func_001411F0(void *, Vec3, s32, s32);
 s32 func_00165DC0(s32, s32);
 void func_0015BCD0(void *, f32, f32, f32, f32, f32);
 void func_00143830(void *);
@@ -40,7 +40,7 @@ void Obj::func_00150280(Vec3 p, s32 u, f32 d, s32 a, s32 b, s32 c) {
     f4C = 0;
     f20 = dt + dt;
     f1C = dt * D_0047FDB4;
-    func_0015BCD0(m, 1.0f, 1.0f, dt + dt, dt + dt, dt + dt);
+    func_0015BCD0(m, 1.0f, 1.0f, f20, f20, f20);
     pos.z += dt;
     pos2 = *q;
     pos.z -= dt;

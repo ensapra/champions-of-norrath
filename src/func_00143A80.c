@@ -1,4 +1,4 @@
-extern u8 D_0047E1F1[];
+extern const char D_0047E1F1[];
 s32 func_00304CFC(s8 *);
 s32 func_00304F60(s8 *, s8 *, s32);
 
@@ -13,11 +13,11 @@ s8 *func_00143A80(Obj *o, s8 *str, s32 n) {
         return 0;
     p = str;
     while (*p != 0) {
-        u8 *t = &D_0047E1F1[(s32)*p];
         s32 c = *p;
-        if (*t & 1)
-            c += 0x20;
-        *p++ = c;
+        s32 r = c;
+        if ((D_0047E1F1 + 0)[c] & 1)
+            r = c + 0x20;
+        *p++ = r;
     }
     len = func_00304CFC(str);
     for (i = 0; o->list[i] != 0; i++) {

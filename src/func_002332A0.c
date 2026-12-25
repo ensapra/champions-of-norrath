@@ -11,8 +11,9 @@ void func_002332A0(Obj *o, V3 *p, s16 c, s32 d) {
   s32 i;
   void *t;
   ovl_ntgui2_func_00108E58(o, &v, c, D_0042D0C0, 10.0f, d);
-  o->f1c = 15.0f;
+  o->vt = D_0044F4C8;
   o->fa8 = D_00481A08;
+  o->f1c = 15.0f;
   o->ff8 = D_004844A4;
   o->fl |= 0x1000008;
   o->bits |= (u64)0x8001 << 18;
@@ -21,7 +22,6 @@ void func_002332A0(Obj *o, V3 *p, s16 c, s32 d) {
   o->fec = 0;
   o->f23c = 0;
   o->f100 = 0;
-  o->vt = D_0044F4C8;
   for (i = 4; i >= 0; i--) o->arr[i] = 1.0f;
   o->fe0 = 1.0f;
   t = o->sub;

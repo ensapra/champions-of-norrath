@@ -3490,8 +3490,8 @@
   },
   "func_00107498": {
    "vram": 1078424,
-   "best_score": 660,
-   "best_by": "Jan222.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001075F0": {
    "vram": 1078768,
@@ -4820,8 +4820,8 @@
   },
   "func_00115B40": {
    "vram": 1137472,
-   "best_score": 705,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00115C78": {
    "vram": 1137784,
@@ -4830,8 +4830,8 @@
   },
   "func_00115D80": {
    "vram": 1138048,
-   "best_score": 450,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00115E70": {
    "vram": 1138288,
@@ -6565,8 +6565,8 @@
   },
   "func_00124CD0": {
    "vram": 1199312,
-   "best_score": 560,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00124CF0": {
    "vram": 1199344,
@@ -11395,8 +11395,8 @@
   },
   "func_00140410": {
    "vram": 1311760,
-   "best_score": 620,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00140450": {
    "vram": 1311824,
@@ -11975,8 +11975,8 @@
   },
   "func_00143A80": {
    "vram": 1325696,
-   "best_score": 640,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00143AA8": {
    "vram": 1325736,
@@ -14405,8 +14405,8 @@
   },
   "func_00150280": {
    "vram": 1376896,
-   "best_score": 600,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0015030C": {
    "vram": 1377036,
@@ -15760,8 +15760,8 @@
   },
   "func_00156348": {
    "vram": 1401672,
-   "best_score": 745,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00156434": {
    "vram": 1401908,
@@ -15785,8 +15785,8 @@
   },
   "func_001564B8": {
    "vram": 1402040,
-   "best_score": 690,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001564C4": {
    "vram": 1402052,
@@ -19020,8 +19020,8 @@
   },
   "func_00166F98": {
    "vram": 1470360,
-   "best_score": 613,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00166FD8": {
    "vram": 1470424,
@@ -21855,8 +21855,8 @@
   },
   "func_0017C6B0": {
    "vram": 1558192,
-   "best_score": 865,
-   "best_by": "Jan222.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0017C748": {
    "vram": 1558344,
@@ -24505,8 +24505,8 @@
   },
   "func_00191490": {
    "vram": 1643664,
-   "best_score": 665,
-   "best_by": "Jan22.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00191498": {
    "vram": 1643672,
@@ -27570,8 +27570,8 @@
   },
   "func_001B10E8": {
    "vram": 1773800,
-   "best_score": 525,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001B1130": {
    "vram": 1773872,
@@ -29430,8 +29430,8 @@
   },
   "func_001D2810": {
    "vram": 1910800,
-   "best_score": 700,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001D2940": {
    "vram": 1911104,
@@ -30950,8 +30950,8 @@
   },
   "func_002085E8": {
    "vram": 2131432,
-   "best_score": 720,
-   "best_by": "Jan22.claude-opus-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00208738": {
    "vram": 2131768,
@@ -32815,8 +32815,8 @@
   },
   "func_002332A0": {
    "vram": 2306720,
-   "best_score": 630,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00233400": {
    "vram": 2307072,
@@ -33220,8 +33220,8 @@
   },
   "func_002468A0": {
    "vram": 2386080,
-   "best_score": 635,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002469D0": {
    "vram": 2386384,
@@ -36875,8 +36875,8 @@
   },
   "func_002A12D8": {
    "vram": 2757336,
-   "best_score": 810,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002A1428": {
    "vram": 2757672,
@@ -44735,8 +44735,8 @@
   },
   "func_0030BB90": {
    "vram": 3193744,
-   "best_score": 885,
-   "best_by": "codex-gpt-6-luna-4"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0030BCE8": {
    "vram": 3194088,

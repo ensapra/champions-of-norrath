@@ -1,5 +1,5 @@
 extern s32 func_00304CFC();
-extern s32 D_006D8FA0[];
+extern s8 *D_006D8FA0[0x2000];
 void func_00166F98(s8 *str) {
     s32 len, i, hash, idx;
     s16 *p;
@@ -16,8 +16,9 @@ void func_00166F98(s8 *str) {
         }
         hash = (hash << 3) + hash;
         hash ^= hash >> 11;
+        hash += hash << 15;
         idx = hash & 0x1fff;
-        while (D_006D8FA0[idx] != (s32)str)
+        while (str != D_006D8FA0[idx])
             idx = (idx + 1) & 0x1fff;
         D_006D8FA0[idx] = 0;
         str = (s8 *)(((s32)(str + len + 2)) & ~1);

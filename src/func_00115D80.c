@@ -11,6 +11,7 @@ struct C8
 {
   u64 a;
 } __attribute__((packed, aligned(4)));
+enum TriggerState { TRIGGER_IDLE = 0 };
 struct Obj
 {
   u32 f0;
@@ -25,15 +26,15 @@ struct Obj
   u8 b29;
   u32 f2C;
   f32 f30;
-  u32 f34;
+  enum TriggerState f34;
   u16 h38;
   f32 f3C;
   f32 f40;
-  u32 f44;
+  void *f44;
   u32 vt;
   struct C8 d;
   struct C8 e;
-  u32 f5C;
+  struct Obj *f5C;
   u8 b60;
   u8 b61;
   u32 f64;
@@ -43,7 +44,6 @@ struct Obj
 struct Obj *func_00115D80(struct Obj *in)
 {
   struct Obj *out = func_001441B8(0x70);
-  u32 new_var;
   struct Obj *result;
   if (out)
   {
@@ -52,12 +52,7 @@ struct Obj *func_00115D80(struct Obj *in)
     func_00194498(&out->f4, &in->f4);
     func_00194498(&out->f8, &in->f8);
     out->fC = in->fC;
-    {
-      u64 a = in->c.a;
-      u32 b = in->c.b;
-      out->c.a = a;
-      out->c.b = b;
-    }
+    __builtin_memcpy(&out->c, &in->c, sizeof(out->c));
     {
       f32 f = in->f1C;
       u32 w = in->f24;
@@ -68,28 +63,25 @@ struct Obj *func_00115D80(struct Obj *in)
     out->b28 = in->b28;
     out->b29 = in->b29;
     out->vt = (u32) D_0044C8C0;
-    new_var = in->f2C;
     {
-      u32 b = in->f34;
-      u16 h = in->h38;
-      u32 w = in->f44;
-      u32 a = new_var;
+      u32 a;
+      enum TriggerState b;
+      u16 h;
+      void *w;
+      a = in->f2C;
       out->f30 = in->f30;
-      out->f44 = w;
+      b = in->f34;
+      h = in->h38;
+      w = in->f44;
       out->f3C = in->f3C;
       out->f34 = b;
-      out->h38 = h;
       out->f2C = a;
+      out->h38 = h;
       out->f40 = in->f40;
+      out->f44 = w;
     }
-    {
-      u64 a = in->d.a;
-      out->d.a = a;
-    }
-    {
-      u64 a = in->e.a;
-      out->e.a = a;
-    }
+    __builtin_memcpy(&out->d, &in->d, sizeof(out->d));
+    __builtin_memcpy(&out->e, &in->e, sizeof(out->e));
     out->f5C = in->f5C;
     out->b60 = in->b60;
     out->b61 = in->b61;

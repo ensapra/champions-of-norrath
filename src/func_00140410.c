@@ -1,4 +1,4 @@
-s32 func_00304168(const char*,const char*); s32 func_00304CFC(const char*); char *func_0030436C(char*,s32); void func_00304640(char*,const char*); extern u8 D_0047E1F1[]; s32 D_00486898; extern char *D_005182C0[512]; extern s32 D_00518AC0[512];
+s32 func_00304168(const char*,const char*); s32 func_00304CFC(const char*); char *func_0030436C(char*,s32); void func_00304640(char*,const char*); extern u8 D_0047E1F0[]; s32 D_00486898; extern char *D_005182C0[512]; extern s32 D_00518AC0[512];
 void func_00140410(char *name, s32 val) {
     char buf[0x200];
     s32 len, i, c, h, idx;
@@ -12,7 +12,7 @@ void func_00140410(char *name, s32 val) {
     h = 0;
     for (i = 0; i < len; i++) {
         c = name[i];
-        if (D_0047E1F1[c] & 1) c += 0x20;
+        if ((D_0047E1F0 + 1)[c] & 1) c += 0x20;
         h += c;
         h += h << 10;
         h ^= h >> 6;
