@@ -1,0 +1,41 @@
+typedef struct {
+    s32 unk00;
+    f32 unk04, unk08, unk0C;
+    s32 unk10, unk14, unk18, unk1C, unk20, unk24;
+    s32 unk28, unk2C, unk30;
+    u8 pad34[0xC4 - 0x34];
+    s32 unkC4;
+    f32 unkC8, unkCC, unkD0;
+    s32 unkD4, unkD8;
+    u8 padDC[0x100 - 0xDC];
+} GameConfig;
+
+extern GameConfig D_007D0B70;
+extern s32 D_00484040, D_0048433C, D_00484340, D_00484498;
+extern s32 D_00484F58, D_00484F5C, D_00484F60, D_00485010;
+extern s32 D_00485938, D_004865DC, D_00486640, D_00486644;
+extern f32 D_00484420, D_00485930, D_00485934;
+extern f32 D_00486630, D_00486634, D_00486638;
+
+void func_001CC920(void)
+{
+    D_007D0B70.unk0C = D_00485930;
+    D_007D0B70.unk08 = D_00485934;
+    D_007D0B70.unk10 = D_00485938;
+    D_007D0B70.unk24 = D_00484498;
+    D_007D0B70.unk04 = D_00484420;
+    D_007D0B70.unk14 = D_00484040;
+    D_007D0B70.unk18 = D_00485010;
+    D_007D0B70.unk1C = D_0048433C;
+    D_007D0B70.unk20 = D_00484340;
+    D_007D0B70.unk28 = D_00484F58;
+    D_007D0B70.unk2C = D_00484F5C;
+    D_007D0B70.unk30 = D_00484F60;
+
+    D_007D0B70.unkC4 = D_004865DC;
+    D_007D0B70.unkC8 = D_00486630;
+    D_007D0B70.unkCC = D_00486634;
+    D_007D0B70.unkD0 = D_00486638;
+    D_007D0B70.unkD8 = D_00486640;
+    D_007D0B70.unkD4 = D_00486644;
+}

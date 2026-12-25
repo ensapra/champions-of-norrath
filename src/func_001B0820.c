@@ -1,8 +1,3 @@
-s32 func_001AFD10(s32, s32, s32, s32, s32, s32);
-s32 func_001B05D0(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
-    return func_001AFD10(0x80000008, arg3, 0x40, 0, 0, 0) ? 0 : 0x800;
-}
-
 typedef struct Req {
     char pad0[0xC];
     s32 fC;
@@ -50,15 +45,3 @@ void func_001B0820(ReqSrc *s) {
         func_001AE5D0(q->id, r, q);
 }
 
-typedef struct { char pad[0x10]; s32 flags; char pad14[4]; s32 serial; } Obj1B;
-typedef struct { Obj1B *o; s32 serial; } Handle;
-s32 func_001B0AA8(Handle *h) {
-    Obj1B *o = h->o;
-    if (o != 0 && h->serial == o->serial) {
-        if (o->flags & 1)
-            goto ok;
-    }
-    return 0;
-ok:
-    return 1;
-}
