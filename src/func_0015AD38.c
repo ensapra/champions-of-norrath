@@ -1,11 +1,22 @@
-typedef struct { s32 a; u32 flags; u8 pad[0x1C]; } E15AD;
-typedef struct { u8 pad[0xB80]; E15AD *tbl; } G15AD;
+typedef struct {
+    u32 unk0;
+    u32 flags;
+    u8 unk8[0x1C];
+} GuiEntry;
 
-s32 func_0015AD38(G15AD *g, s32 i)
+typedef struct {
+    u8 unk0[0xB80];
+    GuiEntry *entries;
+} Gui;
+
+s32_bool func_0015AD38(Gui *gui, s32 index)
 {
-    u32 addr = (u32)i * 36 + (u32)g->tbl;
-    E15AD *e = (E15AD *)addr;
-    if (e->flags & 1)
-        return 1;
-    return 0;
+    u32 base = (u32)gui->entries;
+    u32 address = index * sizeof(GuiEntry);
+    address += base;
+
+    address = ((GuiEntry *)address)->flags;
+    if (address & 1)
+        return TRUE;
+    return FALSE;
 }
