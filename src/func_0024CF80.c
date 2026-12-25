@@ -4,14 +4,15 @@ typedef struct { u16 flags; u8 pad[18]; } F;
 extern R D_007D8110[];
 extern E D_007D8F20[];
 extern F D_007D8F24[];
-extern s8 D_0042DDB8[][2];
+typedef struct { s8 core, voice; } Channel;
+extern Channel D_0042DDB8[];
 s32 D_00486BC0[2];
 s32 D_00486BC8[2];
 
 void func_0024CF80(s32 x)
 {
     s32 id, type, i;
-    s32 mask, va, vb;
+    s32 mask;
     if (x == -1) return;
     if (x & 0x8000) {
         id = x & 0xFF;
@@ -22,15 +23,11 @@ void func_0024CF80(s32 x)
                 func_0024CF80(i);
         }
     } else {
-        s32 q0 = D_0042DDB8[x][0];
-        s32 q1 = D_0042DDB8[x][1];
+        s32 q0 = D_0042DDB8[x].core;
+        s32 q1 = D_0042DDB8[x].voice;
         mask = 1 << q1;
-        va = D_00486BC0[q0];
-        vb = D_00486BC8[q0];
-        va &= ~mask;
+        D_00486BC8[q0] |= mask;
+        D_00486BC0[q0] &= ~mask;
         D_007D8F24[x].flags = 0;
-        vb |= mask;
-        D_00486BC8[q0] = vb;
-        D_00486BC0[q0] = va;
     }
 }

@@ -19,8 +19,8 @@ void func_001711D0(u32 *src) {
         t = u + 32;
         do {
             *t = *src >> (32 - k++);
-            *b++ = *src++ >> 2;
-            *t -= *src++;
+            *(volatile u32 *)b++ = *src++ >> 2;
+            *t -= *(volatile u32 *)src++;
             t--;
         } while (src[1] != -1);
     }

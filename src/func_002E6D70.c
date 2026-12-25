@@ -13,14 +13,16 @@ void func_002E73F8(s32); void func_002E7770(s32); void func_003021B0(void *, s32
 
 s32 func_002E6D70(void) {
     s32 i;
-    A *a;
-    B *b;
-    G *g = D_008EBDD8;
-    for (i = 0, a = g->a; i < g->na; i++, a++) {
-        if (a->state == 4) func_002E73F8(a->h);
+    G *g;
+    for (i = 0; i < D_008EBDD8->na; i++) {
+        A *keyboard = &D_008EBDD8->a[i];
+        if (keyboard->state == 4)
+            func_002E73F8(keyboard->h);
     }
-    for (i = 0, b = g->b; i < D_008EBDD8[0].nb; i++, b++) {
-        if (b->state == 4) func_002E7770(b->h);
+    for (i = 0; i < D_008EBDD8->nb; i++) {
+        B *mouse = &D_008EBDD8->b[i];
+        if (mouse->state == 4)
+            func_002E7770(mouse->h);
     }
     g = D_008EBDD8;
     g->f38 = 1;
