@@ -4,7 +4,7 @@ extern "C" s32 func_001411F0(O *, V3, s32, s32);
 extern "C" s32 func_0017DB78(f32, s32, V3, s32);
 extern "C" s32 D_0044CCB8[];
 extern "C" s32 D_004844A0;
-extern "C" void func_0021D578(O *o, V3 src, s16 a2, s32 a3) {
+extern "C" volatile u64 func_0021D578(O *o, V3 src, s16 a2, s32 a3) {
     func_001411F0(o, src, 0, a3);
     o->f48 = D_0044CCB8;
     o->f0C |= 0x10;

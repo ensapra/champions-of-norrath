@@ -14,7 +14,7 @@ typedef struct {
     s32 f20;
 } ObjC;
 
-void func_002B10B8(ObjC *a, s32 arg1, s32 arg2, f32 t) {
+s64 func_002B10B8(ObjC *a, s32 arg1, s32 arg2, f32 t) {
     u32 r;
     t = t * 60.0f;
     a->f0 = 0;
@@ -29,4 +29,5 @@ void func_002B10B8(ObjC *a, s32 arg1, s32 arg2, f32 t) {
     a->f14 = D_00452660;
     a->f1C = arg1;
     a->f20 = func_00180260();
+    return a->f20;
 }
