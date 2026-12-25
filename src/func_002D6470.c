@@ -1,9 +1,9 @@
-typedef struct { s32 id; volatile s32 len; s32 pad; s32 busy; u8 *buf; } S_8DE610;
+typedef struct { volatile s32 id; volatile s32 len; s32 pad; volatile s32 busy; u8 *buf; } S_8DE610;
 extern S_8DE610 D_008DE610;
 extern u8 D_008DE640[];
 extern s32 func_002DD640();
 extern void func_002DD698();
-extern s32 func_002DF8C8(s32, s32, u8*, s32, s32);
+extern s32 func_002DF8C8(s32, s32);
 extern void func_002DF8F8(s32);
 s32 func_002D6470(s8 *src, s32 n) {
     s32 total = 0, i = 0, lock;
@@ -27,7 +27,7 @@ s32 func_002D6470(s8 *src, s32 n) {
         }
         D_008DE610.len = i + 12;
         *(s16*)buf = D_008DE610.len;
-        if (func_002DF8C8(D_008DE610.id, (s8)buf[7], buf, 10, -1) < 0) {
+        if (func_002DF8C8(D_008DE610.id, (s8)buf[7]) < 0) {
             D_008DE610.busy = 0;
             if (lock) { func_002DD698(); return -1; }
             return -1;
