@@ -5,11 +5,11 @@ extern s32 D_004449F4;
 extern Req D_008E04C0[];
 extern u8 D_008E1100[];
 extern u8 D_008E1BC0[];
-Hdr *func_002D8A80(void); void func_002D8EF8(s32); void func_002D8F28(void);
+Hdr *func_002D8A80(s32); s32 func_002D8EF8(s32); void func_002D8F28(void);
 s32 CreateSema_2(SemaParam*); void DeleteSema_2(s32); void WaitSema_2(s32);
 s32 func_002D8270(void*,s32,s32,void*,s32,void*,s32,s32,s32);
-s32 func_002DABC0(void){
-  Hdr *t = func_002D8A80();
+s32 func_002DABC0(s32 fd) {
+  Hdr *t = func_002D8A80(fd);
   SemaParam sp;
   s32 res[4];
   s32 id, r;
@@ -34,5 +34,6 @@ s32 func_002DABC0(void){
   if (!r) { DeleteSema_2(id); return -11; }
   WaitSema_2(id);
   DeleteSema_2(id);
-  return res[0] > -1 ? 0 : res[0];
+  if (res[0] < 0) return res[0];
+  return 0;
 }

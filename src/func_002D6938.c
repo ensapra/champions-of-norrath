@@ -12,6 +12,7 @@ extern char D_0047B720[];
 
 void func_002D6938(f64 x) {
     s32 e = 0;
+    s32 digits;
     if (func_002FBA48(x, 0.0) < 0) {
         x = func_002FB618(0.0, x);
         D_00444960[0](0x2D);
@@ -29,8 +30,8 @@ void func_002D6938(f64 x) {
             }
         }
     }
-    x = func_002FB680(x, 10000000.0);
-    func_002D7098(D_0047B710, func_002D68A0(func_002F9BD8(x)));
+    digits = func_002D68A0(func_002F9BD8(func_002FB680(x, 1000000.0)));
+    func_002D7098(D_0047B710, digits);
     if (e >= 0)
         func_002D7098(D_0047B718, e);
     else
