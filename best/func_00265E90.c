@@ -1,2 +1,0 @@
-extern void *D_00485C6C;
-void func_00265E90(u8 *arg0){s32 y=0;void*w=D_00485C6C;s32 h=((*(s32*)((u8*)w+0x1804)-*(s32*)((u8*)w+0x1800))*6)+0x18;if(h<=0)return;u8*row=arg0;do{s32 x=0;s32 width=((*(s32*)((u8*)w+0x180c)-*(s32*)((u8*)w+0x1808))*6)+0x18;if(width>0){u8*base=row; s32 mask=-0x13;do{u8*p=base+x;u8 c=*p;x++;if(c&0x10)*p=c&mask;w=D_00485C6C;width=((*(s32*)((u8*)w+0x180c)-*(s32*)((u8*)w+0x1808))*6)+0x18;}while(x<width);}w=D_00485C6C;y++;row+=0xd8;h=((*(s32*)((u8*)w+0x1804)-*(s32*)((u8*)w+0x1800))*6)+0x18;}while(y<h);}

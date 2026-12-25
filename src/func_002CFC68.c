@@ -1,7 +1,7 @@
 s32 func_00165238(void);
 s32 func_001663F0(s32);
 void func_00167E68(void);
-void func_00190A48(s32, s32, void *);
+void func_00190A48(s32);
 void func_001911F8(s32);
 void func_00191200(s32, s32);
 void func_001CB5F8(s32);
@@ -28,7 +28,7 @@ s64 func_002CFC68(s32 (*callback)(void)) {
             !(D_0034BEB8.f60 & 0xFF0FFFFF))
             D_00483F1C = D_00483F1C - 1;
         D_004844A4++;
-        func_00190A48(0, D_00483F1C, &D_0034BEB8);
+        func_00190A48(0);
         func_0024B7F8();
     } while (done == 0);
     func_001CB5F8(1);

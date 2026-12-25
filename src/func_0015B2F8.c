@@ -28,7 +28,8 @@ void func_0015B2F8(O *o) {
         o->pos = 0;
     }
     idx = o->idx;
-    base = o->f5AC - (o->f8D4 + o->fCF0) * 2;
+    base = o->f5AC;
+    base -= (o->f8D4 + o->fCF0) * 2;
     if (idx < n)
         o->pos = o->items[idx].f1C;
     else
@@ -38,11 +39,10 @@ void func_0015B2F8(O *o) {
     p = o->pos + off;
     o->pos = p;
     if (p < hi) {
-        t = off - (p - hi);
-        o->off = t;
-        if (t > 0) {
+        o->off = off - (p - hi);
+        if (o->off > 0) {
             o->off = 0;
-            o->pos = hi - t;
+            o->pos = hi - (off - (p - hi));
             return;
         }
         o->pos = hi;

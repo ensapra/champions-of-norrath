@@ -13,7 +13,7 @@ typedef s32 M2C_UNK32;
 #endif
 
 s32 func_001138D0(void *, s32);                     /* extern */
-M2C_UNK func_00291738(s32, void *, M2C_UNK, s32);   /* extern */
+M2C_UNK func_00291738(s32, void *);   /* extern */
 s32 func_00316B18();                                /* extern */
 
 void func_001AB988(void *arg0, void *arg1) {
@@ -24,9 +24,9 @@ void func_001AB988(void *arg0, void *arg1) {
         temp_7 = func_001138D0(arg0, func_00316B18());
         temp_4 = temp_7;
         if (((M2C_FIELD(arg1, s32 *, 0xC) & 0x01000220) == 0x20) && (fabsf(M2C_FIELD(arg1, f32 *, 0x18) - M2C_FIELD(arg0, f32 *, 0x18)) < 60.0f)) {
-            func_00291738(temp_4, arg1, 0x20, temp_7);
+            func_00291738(temp_4, arg1);
             return;
         }
-        func_00291738(temp_4, NULL, 0x20, temp_7);
+        func_00291738(temp_4, NULL);
     }
 }

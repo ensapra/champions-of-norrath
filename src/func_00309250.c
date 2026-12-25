@@ -11,8 +11,12 @@ extern int func_002FFDE8(F *);
 
 int func_00309250(int c, F *fp) {
     int n;
-    if (fp->data == 0) fp->data = D_00448480[0];
-    if (fp->data->didinit == 0) func_003001A8(fp->data);
+    do {
+        if (fp->data == NULL)
+            fp->data = D_00448480[0];
+        if (!fp->data->didinit)
+            func_003001A8(fp->data);
+    } while (0);
     fp->w = fp->lbfsize;
     if (((fp->flags & 8) == 0 || fp->base == 0) && func_003093C0(fp)) return -1;
     c = (unsigned char)c;
