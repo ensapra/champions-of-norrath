@@ -1,3 +1,4 @@
+enum ShooterState { SHOOTER_IDLE = 0 };
 typedef struct S124B80
 {
   s32 unk00;
@@ -13,12 +14,12 @@ typedef struct S124B80
   u8 pad2A[2];
   u32 unk2C;
   f32 unk30;
-  s32 unk34;
+  enum ShooterState unk34;
   u16 unk38;
   u8 pad3A[2];
   f32 unk3C;
   f32 unk40;
-  s32 unk44;
+  void *unk44;
   u8 *unk48;
   u8 unk4C;
   u8 unk4D[4];
@@ -28,7 +29,7 @@ typedef struct S124B80
 extern u8 D_0044D498[];
 extern u8 D_0044A420[];
 extern void *func_001441B8(s32);
-extern void func_00194498(void *, void *);
+extern s32 func_00194498(void *, void *);
 void *func_00124B80(S124B80 *arg0)
 {
   register S124B80 *p;
@@ -36,14 +37,6 @@ void *func_00124B80(S124B80 *arg0)
   register u8 *s;
   s32 i;
   void *res;
-  f32 f30;
-  s32 new_var;
-  u16 u38;
-  s32 i2C;
-  f32 f3C;
-  s32 i34;
-  s32 i44;
-  f32 f40;
   p = func_001441B8(0x58);
   if (p != NULL)
   {
@@ -59,21 +52,19 @@ void *func_00124B80(S124B80 *arg0)
     p->unk28 = arg0->unk28;
     p->unk29 = arg0->unk29;
     p->unk48 = D_0044A420;
-    f30 = arg0->unk30;
-    u38 = arg0->unk38;
-    p->unk30 = f30;
-    i2C = arg0->unk2C;
-    f3C = arg0->unk3C;
-    new_var = arg0->unk44;
-    i34 = arg0->unk34;
-    p->unk3C = f3C;
-    i44 = new_var;
-    f40 = arg0->unk40;
-    p->unk2C = i2C;
-    p->unk34 = i34;
-    p->unk38 = u38;
-    p->unk40 = f40;
-    p->unk44 = i44;
+    {
+      u32 a = arg0->unk2C;
+      enum ShooterState b = arg0->unk34;
+      u16 h = arg0->unk38;
+      void *w = arg0->unk44;
+      p->unk30 = arg0->unk30;
+      p->unk3C = arg0->unk3C;
+      p->unk2C = a;
+      p->unk34 = b;
+      p->unk38 = h;
+      p->unk40 = arg0->unk40;
+      p->unk44 = w;
+    }
     p->unk4C = arg0->unk4C;
     d = ((u8 *) p) + 0x4D;
     i = 3;

@@ -16,9 +16,9 @@ struct Obj {
     f32 g, h;
     s32 i;
     u8 j, k;
-    s32 l;
+    s32 *l;
     f32 m;
-    s32 n;
+    void *n;
     u16 o;
     f32 p, q;
     s32 r;

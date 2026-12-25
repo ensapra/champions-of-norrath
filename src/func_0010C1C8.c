@@ -2,7 +2,7 @@ struct V3 { f32 x, y, z; V3() {} V3(f32 a, f32 b, f32 c) { x = a; y = b; z = c; 
 struct ArgC1 { unsigned char pad[0x10]; f32 x, y, z; unsigned char tail[0x2c]; void *vptr; };
 extern "C" {
 void func_0013EF30(V3 *, V3 *, void **, s32);
-s32 func_002FF3C8(void);
+s32 func_002FF3C8(void) __attribute__((noreturn));
 s32 func_002FD2E0(s32, s32);
 s32 func_0010C1C8(ArgC1 *arg0, f32 radius) {
  V3 lo = V3(arg0->x - radius, arg0->y - radius, arg0->z - radius);

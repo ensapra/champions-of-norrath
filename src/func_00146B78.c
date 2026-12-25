@@ -1,5 +1,5 @@
 extern char func_001C6788[];
-extern char jtbl_004C006C[];
+extern char D_004CB168[];
 extern void func_00118140(void *, s32, void *, void *, void *);
 extern s32 func_00118160(void *);
 extern void func_0013E948(void *);
@@ -11,9 +11,11 @@ extern void func_0013E9A0(void);
 extern void func_0013EC58(void);
 extern void func_0013EC90(void);
 extern void func_00146CB8(void);
-#define FLAG (*(s32 *)0x1C6890)
-#define TAB (*(s32 *)0x1C682C)
-#define KEY (jtbl_004C006C + 0xB0FC)
+extern s32 D_001C6890[];
+#define FLAG D_001C6890[0]
+extern char *D_001C682C[];
+#define TAB D_001C682C[0]
+#define KEY D_004CB168
 void func_00146B78(s32 arg0) {
     s32 a[8];
     s32 b[8];

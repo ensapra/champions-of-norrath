@@ -15,17 +15,15 @@ void func_001670C8(s8 *s) {
         }
         h = h + (h << 3);
         h ^= h >> 11;
+        h += h << 15;
         h &= 0x1FFF;
         while (D_006D8FA0[h] != 0)
             h = (h + 1) & 0x1FFF;
         D_006D8FA0[h] = (s32 *)s;
         s = (s8 *)((s32)(s + len + 2) & -2);
         p = (s16 *)s;
-        if (*p != 0) {
+        while (*p != 0)
             p++;
-            while (*p != 0)
-                p++;
-        }
         s = (s8 *)(p + 1);
     }
 }

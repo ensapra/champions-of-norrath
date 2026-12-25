@@ -1,3 +1,4 @@
+struct Creature;
 struct Vec3 { f32 x, y, z; Vec3() {} };
 struct Sub { char pad[5]; s8 f5; };
 struct Ent { s32 a; s32 b; };
@@ -24,16 +25,14 @@ extern "C" {
 extern char D_0044E790[];
 extern s32 D_004844A4;
 void func_00143830(void *);
-void func_00153FD0(void *, Vec3, s32, s32);
+void *func_00153FD0(void *, Vec3, Creature *, s32);
 void func_001601F8(void *);
 void func_001637A8(void *);
 void func_00163830(void *, s32, s32);
 
-void func_0020FBE0(Obj20FBE0 *o, s32 a1, s32 a2, s32 a3, s32 a4, s32 a5, Vec3 *p6, Vec3 *p7, f32 f, s32 s0, s32 s8) {
+s64 func_0020FBE0(Obj20FBE0 *o, s32 a1, s32 a2, s32 a3, s32 a4, s32 a5, Vec3 q, Vec3 r, s32 s0, f32 f, Creature *owner) {
     Sub *sb = &o->sub;
-    Vec3 q = *p6;
-    Vec3 r = *p7;
-    func_00153FD0(o, q, s8, a1);
+    func_00153FD0(o, q, owner, a1);
     o->vtbl = D_0044E790;
     sb->f5 = 1;
     o->fA0 = f;
@@ -51,5 +50,6 @@ void func_0020FBE0(Obj20FBE0 *o, s32 a1, s32 a2, s32 a3, s32 a4, s32 a5, Vec3 *p
     o->f98 = 0;
     o->flags |= 1;
     o->f9C = D_004844A4 + 0x12C;
+    return o->flags;
 }
 }
