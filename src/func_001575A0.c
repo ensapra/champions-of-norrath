@@ -36,10 +36,12 @@ s32 D_0047FC34;
 
 void func_001575A0(Parent *arg0) {
     Rec *p = &arg0->recs[arg0->unk_4EC];
-    p->unk_10 = ((0x800 - (D_0047FC30 >> 1)) * 16) - arg0->unk_828;
+    s32 offX = ((0x800 - (D_0047FC30 >> 1)) << 4) - arg0->unk_828;
+    s32 offY = ((0x800 - (D_0047FC34 >> 1)) << 4) - arg0->unk_82C;
+    p->unk_10 = offX;
+    p->unk_14 = offY;
     p->x0 = arg0->unk_830 >> 4;
     p->x1 = (arg0->unk_838 >> 4) - 1;
     p->y0 = (arg0->unk_834 + 7) >> 4;
     p->y1 = ((arg0->unk_83C + 15) >> 4) - 1;
-    p->unk_14 = ((0x800 - (D_0047FC34 >> 1)) * 16) - arg0->unk_82C;
 }

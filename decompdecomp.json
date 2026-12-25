@@ -4630,8 +4630,8 @@
   },
   "func_00113A30": {
    "vram": 1129008,
-   "best_score": 2535,
-   "best_by": "Jan22.claude-opus-medium-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00113B40": {
    "vram": 1129280,
@@ -8305,8 +8305,8 @@
   },
   "func_00133CB8": {
    "vram": 1260728,
-   "best_score": 230,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00133D88": {
    "vram": 1260936,
@@ -16115,8 +16115,8 @@
   },
   "func_001575A0": {
    "vram": 1406368,
-   "best_score": 3380,
-   "best_by": "Jan22.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00157668": {
    "vram": 1406568,
@@ -21655,8 +21655,8 @@
   },
   "func_0017AE78": {
    "vram": 1551992,
-   "best_score": 2393,
-   "best_by": "autopilot"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0017AF48": {
    "vram": 1552200,
@@ -21685,8 +21685,8 @@
   },
   "func_0017B458": {
    "vram": 1553496,
-   "best_score": 2393,
-   "best_by": "autopilot"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_0017B4E8": {
    "vram": 1553640,
@@ -30410,8 +30410,8 @@
   },
   "func_001F4D50": {
    "vram": 2051408,
-   "best_score": 2005,
-   "best_by": "Jan22.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_001F4E60": {
    "vram": 2051680,
@@ -34985,8 +34985,8 @@
   },
   "func_00272BB8": {
    "vram": 2567096,
-   "best_score": 1905,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00272CC0": {
    "vram": 2567360,
@@ -35180,8 +35180,8 @@
   },
   "func_00277EC0": {
    "vram": 2588352,
-   "best_score": 2039,
-   "best_by": "Jan222.claude-sonnet-5-5-medium"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_00277FD8": {
    "vram": 2588632,
@@ -40740,8 +40740,8 @@
   },
   "func_002D5EB8": {
    "vram": 2973368,
-   "best_score": 2342,
-   "best_by": "Jan222.codex-gpt-61-terra-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002D6028": {
    "vram": 2973736,
@@ -41345,8 +41345,8 @@
   },
   "func_002DD190": {
    "vram": 3002768,
-   "best_score": 2170,
-   "best_by": "autopilot"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002DD280": {
    "vram": 3003008,
@@ -42180,8 +42180,8 @@
   },
   "func_002E3D90": {
    "vram": 3030416,
-   "best_score": 2677,
-   "best_by": "Jan22.codex-gpt-6-luna-1"
+   "matched_by": "brendongl",
+   "readable": false
   },
   "func_002E3E60": {
    "vram": 3030624,
