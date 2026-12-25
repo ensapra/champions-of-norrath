@@ -1,5 +1,5 @@
 typedef struct { f32 x, y, z; } V3;
-void mat3x3_mul_vec3(V3 *, void *, V3 *, V3 *);
+s32 mat3x3_mul_vec3(V3 *, void *, V3 *);
 
 void func_00272E20(u8 *w, V3 *a, V3 *b) {
     V3 tmp;
@@ -10,17 +10,14 @@ void func_00272E20(u8 *w, V3 *a, V3 *b) {
     f32 s = *(f32 *)(w + 0x2A0);
     V3 *m;
     V3 *q;
-    f32 az, ay, ax, bx, by, bz;
     p->x += a->x * s;
     p->y += a->y * s;
     p->z += a->z * s;
-    az = a->z; ay = a->y; ax = a->x;
-    bx = b->x; by = b->y; bz = b->z;
-    cross.z = bx * ay - by * ax;
-    cross.y = bz * ax - bx * az;
-    cross.x = by * az - bz * ay;
+    cross.x = b->y * a->z - b->z * a->y;
+    cross.y = b->z * a->x - b->x * a->z;
+    cross.z = b->x * a->y - b->y * a->x;
     tmp = cross;
-    mat3x3_mul_vec3(o, w + 0x45C, &tmp, b);
+    mat3x3_mul_vec3(o, w + 0x45C, &tmp);
     m = (V3 *)(w + 0x4C8);
     o->x = o->x * m->x;
     q = (V3 *)(w + 0x4B0);

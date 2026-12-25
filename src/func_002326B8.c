@@ -15,12 +15,12 @@ extern char D_00472128[];
 extern char D_00472138[];
 extern char D_00485828[];
 extern char D_00485838[];
-extern const f32 D_004819D0;
+extern const volatile f32 D_004819D0;
 extern const f32 D_004819D4;
 void func_0010D250(Vec3 *, void *, s32);
 s32 func_001129F0(void *, void *);
 s32 func_00152CC8(void *, char *);
-void func_00160128(void *, s32, s32, f32);
+void func_00160128(void *, s32, f32, s32);
 void func_001639E8(void *);
 s32 func_00165DC0(void *, char *);
 s32 func_00304168(void *, char *);
@@ -36,7 +36,7 @@ void func_002326B8(Obj2326B8 *o, s32 arg1) {
                     a = func_00165DC0(o->blk3C0, D_00472128);
                 }
                 if (a != 0 || (a = func_00152CC8(o, D_00485828)) != 0) {
-                    func_00160128(o->blk120, a, 3, D_004819D0);
+                    func_00160128(o->blk120, a, D_004819D0, 3);
                 }
             }
         }
@@ -48,7 +48,7 @@ one: {
             o->p110 = w;
             if (o->f23C != m) {
                 void *b = o->blk120;
-                func_00160128(b, func_00165DC0(o->blk3C0, D_00472138), 0x803, D_004819D4);
+                func_00160128(b, func_00165DC0(o->blk3C0, D_00472138), D_004819D4, 0x803);
                 func_001639E8(b);
             }
         }

@@ -8,7 +8,7 @@ s32 D_004844C8;
 s8 D_004866CC;
 void func_0018BF30(void)
 {
-  struct 
+  struct Packet
   {
     QW *end;
     QW *tag;
@@ -29,32 +29,34 @@ void func_0018BF30(void)
     q = p + 1;
     r = p + 2;
     s = p + 3;
+    sp.end = end;
+    sp.tag = p;
+    v = ((u32 *) p) + 3;
+    sp.vif = v;
+    sp.gif = q;
     q->a = 0x1000000000008000ULL;
     q->b = 0xE;
     r->b = 0x40;
     r->a = 0x01BF000004FF0000ULL;
     s->a = 0x01BF000004FF0000ULL;
     s->b = 0x41;
-    v = ((u32 *) p) + 3;
     q->a |= ((((u64 *) end) - ((u64 *) q)) - 2) >> 1;
     ((u32 *) p)[2] = 0x11000000;
     t = (((((u64 *) end) - ((u64 *) p)) - 2) >> 1) | 0x10000000;
     p->a = t;
     *v = (((((char *) end) - ((char *) v)) - 4) >> 4) | 0x50000000;
-    sp.end = end;
-    sp.tag = p;
-    sp.gif = q;
-    sp.vif = v;
     if (((t >> 28) & 7) == 1)
     {
       p->a = (t & ((s32) 0x8FFFFFFF)) | 0x60000000;
     }
     else
     {
-      sp.tag = 0;
-      end->b = 0;
-      sp.end = p + 5;
-      end->a = 0x60000000;
+      volatile struct Packet *packet = &sp;
+      volatile QW *tail = end;
+      packet->tag = 0;
+      tail->b = 0;
+      packet->end = p + 5;
+      tail->a = 0x60000000;
     }
     {
       void *old = (void *) D_004844C8;

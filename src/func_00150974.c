@@ -24,25 +24,31 @@ s64 func_00150974(void *arg0)
   u8 *base = ((u8 *) arg0) + (F(0x4EC) * 160);
   Packet *a = (Packet *) (base + 0x640);
   Packet *b = (Packet *) (base + 0x690);
-  Scissor sc;
-  sc.word = a->scissor.word;
+  s64 old = a->scissor.word;
+  s64 result;
   if (F(0x858))
   {
     s32 x1 = F(0x838);
     s32 y0 = F(0x834);
     s32 y1 = F(0x83C);
+    Scissor sc;
+    sc.word = old;
     sc.f.x0 = ((s64) F(0x830)) >> 4;
     sc.f.x1 = (x1 >> 4) - 1;
     sc.f.y0 = (y0 + 7) >> 4;
-    (&sc)->f.y1 = ((y1 + 15) >> 4) - 1;
+    sc.f.y1 = ((y1 + 15) >> 4) - 1;
+    result = sc.word;
   }
   else
   {
+    Scissor sc;
+    sc.word = old;
     sc.f.x0 = 0;
     sc.f.y0 = 0;
     sc.f.x1 = 0;
     sc.f.y1 = 0;
+    result = sc.word;
   }
-  a->scissor.word = sc.word;
+  a->scissor.word = result;
   return b->scissor.word = *((volatile s64 *) (&a->scissor.word));
 }

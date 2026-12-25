@@ -7,6 +7,7 @@ struct C12
   u64 a;
   u32 b;
 } __attribute__((packed, aligned(4)));
+enum FireBombState { FIREBOMB_IDLE = 0 };
 struct Obj
 {
   u32 f0;
@@ -21,12 +22,12 @@ struct Obj
   u8 b29;
   u32 f2C;
   f32 f30;
-  u32 f34;
+  enum FireBombState f34;
   u16 h38;
   f32 f3C;
   f32 f40;
-  u32 f44;
-  u32 vt;
+  void *f44;
+  u32 *vt;
   u8 b4C;
   u8 b4D;
   u8 b4E;
@@ -40,7 +41,7 @@ struct Obj *func_001284E0(struct Obj *in)
   struct Obj *result;
   if (out)
   {
-    out->vt = (u32) D_0044D498;
+    out->vt = D_0044D498;
     func_00194498(&out->f0, &in->f0);
     func_00194498(&out->f4, &in->f4);
     func_00194498(&out->f8, &in->f8);
@@ -60,12 +61,12 @@ struct Obj *func_001284E0(struct Obj *in)
     out->f20 = in->f20;
     out->b28 = in->b28;
     out->b29 = in->b29;
-    out->vt = (u32) D_00449430;
+    out->vt = D_00449430;
     {
-      u32 w = in->f44;
       u32 a = in->f2C;
-      unsigned short b = in->f34;
+      enum FireBombState b = in->f34;
       u16 h = in->h38;
+      void *w = in->f44;
       out->f30 = in->f30;
       out->f3C = in->f3C;
       out->f2C = a;
