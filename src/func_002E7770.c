@@ -6,7 +6,7 @@ typedef struct {
     char p3[0x4C8 - 0x60]; E e[1];
 } G;
 extern G D_008EBDD8;
-s32 WaitSema_2(s32, s32);
+s32 WaitSema_2(s32);
 s32 SignalSema_2(s32);
 s32 func_002E7770(s32 a) {
     G *g = &D_008EBDD8;
@@ -17,7 +17,7 @@ s32 func_002E7770(s32 a) {
     } else {
         E *tab = (E *)((char *)g + 0x4C8);
         E *e = &tab[n];
-        WaitSema_2(g->f2C, n);
+        WaitSema_2(g->f2C);
         g->f5C -= 1;
         if (e->st == 4) e->st = 1;
         SignalSema_2(g->f2C);

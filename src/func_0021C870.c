@@ -14,16 +14,13 @@ extern void func_00140678(int, Obj *volatile *, int);
 void func_0021C870(void *arg0, int arg1) {
     Obj *volatile items[16];
     Obj *volatile *it;
-    Obj *o;
     if (func_00143A80(arg0, D_004853C8, 0) != 0) {
         func_00140678(func_00143A80(arg0, D_004853C8, 0), items, 0x10);
         it = items;
-        if (*it != 0) {
-            o = *it;
-            do {
-                it++;
-                o->Fn(arg1);
-            } while ((o = *it) != 0);
+        while (*it != 0) {
+            Obj *o = *(Obj **)it;
+            ++it;
+            o->Fn(arg1);
         }
     }
 }
