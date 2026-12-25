@@ -17,31 +17,31 @@ void func_0014FEC4(N *, s32 *, s32 *, s32 *, s32 *);
 void func_0014BA50(s32, s32, s32, s32, s32 *, s32 *, s32 *, s32 *);
 
 s32 func_0014EC9C(N *o) {
-    s32 a[4];
-    s32 r[4];
+    s32 x, y, width, height;
+    s32 left, top, right, bottom;
     N *n;
     N *first;
     if (o->flag == 0) {
         first = o->next;
         if (first == 0) goto fail;
         n = first;
-        r[0] = o->x;
-        r[1] = o->y;
-        r[2] = o->x + o->w + o->m * 2;
-        r[3] = o->y + o->h + o->m * 2;
+        left = o->x;
+        top = o->y;
+        right = o->x + o->w + o->m * 2;
+        bottom = o->y + o->h + o->m * 2;
         do {
-            func_0014FEC4(n, &a[0], &a[1], &a[2], &a[3]);
-            func_0014BA50(0, 0, a[2], a[3], &r[0], &r[1], &r[2], &r[3]);
-            if (r[0] >= r[2] || r[3] <= r[1]) {
+            func_0014FEC4(n, &x, &y, &width, &height);
+            func_0014BA50(0, 0, width, height, &left, &top, &right, &bottom);
+            if (left >= right || top >= bottom) {
 fail:
                 o->ok = 0;
                 return 0;
             }
-            r[0] += a[0];
-            r[2] += a[0];
-            r[1] += a[1];
-            r[3] += a[1];
+            left += x;
+            top += y;
+            right += x;
             n = n->next;
+            bottom += y;
         } while (n);
     }
     o->ok = 1;

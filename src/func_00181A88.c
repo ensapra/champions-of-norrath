@@ -11,7 +11,7 @@ extern Sys181A88 D_001D2340;
 extern s32 D_001E24FC[];
 extern char D_004CD718[];
 extern char D_004CD730[];
-void func_001A2850(const char *);
+s32 func_001A2850(const char *);
 
 s32 func_00181A88(u32 mode)
 {
@@ -27,10 +27,9 @@ s32 func_00181A88(u32 mode)
     if (i == 6) return 0;
     if (D_001D2340.avail[3] < 0) return 0;
     if (D_001D2340.avail[2] < 0) return 0;
-    st = D_001D2340.state;
-    if (st == 2) {
+    if (D_001D2340.state == 2) {
         D_001D2340.state = 3;
-    } else if (st == 3) {
+    } else if (D_001D2340.state == 3) {
         D_001D2340.state = 2;
     } else if (mode < 6) {
         if (D_001D2340.avail[mode] < 0) return 0;

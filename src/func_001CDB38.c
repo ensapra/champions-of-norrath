@@ -39,7 +39,6 @@ void func_001CDB38(Obj *arg0)
   s32 id;
   s32 result;
   s32 n;
-  s32 found;
   Entry *e;
   Item *it;
   if (arg0)
@@ -55,7 +54,6 @@ void func_001CDB38(Obj *arg0)
   {
     if ((arg0->name && (func_003044FC(arg0->name, D_0046CA88) == 0)) && (D_00484538 > 0))
     {
-      found = D_00486B18;
       new_var = D_00408600;
       e = (Entry *) (new_var + 0xAC);
       n = D_00484538;
@@ -64,13 +62,12 @@ void func_001CDB38(Obj *arg0)
         it = e->item;
         if (((((it && (e->active > 0.0f)) && (arg0->minx <= it->x)) && (arg0->miny <= it->y)) && (it->x <= arg0->maxx)) && (it->y <= arg0->maxy))
         {
-          found = 0;
+          D_00486B18 = 0;
         }
         n--;
         e = (Entry *) (((char *) e) + 0x5DB0);
       }
       while (n != 0);
-      D_00486B18 = found;
     }
   }
 }

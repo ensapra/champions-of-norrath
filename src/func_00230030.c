@@ -3,7 +3,7 @@ typedef struct { f32 x, y, z; f32 pad[5]; } Vec8;
 typedef struct { char pad[0x10]; Vec3 pos; char pad2[0x88-0x1C]; s8 f88; s8 f89; u8 f8A; } Obj;
 f32 func_0015A540(s32);
 void func_00143830(Obj *);
-void func_001815C8(Vec3 *, s32, s32, s32, s32, s32, s32, s32, f32, f32);
+void func_001815C8(Vec3 *, f32, f32, s32, s32, s32, s32, s32, s32, s32);
 s32 D_004844A4;
 s32 D_00484F68;
 void func_00230030(Obj *o) {
@@ -22,8 +22,8 @@ void func_00230030(Obj *o) {
     }
     if ((u32)(o->f8A - 2) < 2) {
         w = o->pos;
-        func_001815C8(&w, 0x7C, 0x51, 0x3E, 0x7D, D_00484F68, 0, 0, 26.0f, (f32)(r * 64 + 0x4E20));
+        func_001815C8(&w, 26.0f, (f32)(r * 64 + 0x4E20), 0x7C, 0x51, 0x3E, 0x7D, D_00484F68, 0, 0);
         return;
     }
-    func_001815C8((Vec3 *)&v, 0xFA, 0x96, 0, 0x28, D_00484F68, 0, 2, 25.0f, (f32)(r * 64 + 0x36AC));
+    func_001815C8((Vec3 *)&v, 25.0f, (f32)(r * 64 + 0x36AC), 0xFA, 0x96, 0, 0x28, D_00484F68, 0, 2);
 }

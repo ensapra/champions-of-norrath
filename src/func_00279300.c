@@ -1,14 +1,15 @@
-typedef struct { s32 x, y, z; } V3;
-typedef struct { V3 v; char pad[0x30]; s32 idx; } Pt;
-typedef struct { s32 f0; s32 n; s32 f8; s32 fC; s32 f10; s32 pts; } List;
-#define EL(l, i) ((Pt *)((i) * 64 + (l)->pts))
+typedef struct Pt Pt;
+typedef struct { s32 x, y; Pt *link; } PointData;
+struct Pt { PointData v; char pad[0x30]; s32 idx; };
+typedef struct { s32 f0; s32 n; s32 f8; s32 fC; s32 f10; Pt *pts; } List;
+#define EL(l, i) ((Pt *)((i) * 64 + (s32)(l)->pts))
 extern char D_00476088[];
-s32 func_00144368(s32, char *);
+Pt *func_00144368(s32, char *);
 void func_00279470(List *);
 
 void func_00279300(List *a, List *b, List *c, s32 k) {
     s32 i;
-    s32 r;
+    Pt *r;
     a->f0 = b->f0;
     if (k != 0) {
         a->f8 = 1;

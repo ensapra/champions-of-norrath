@@ -7,7 +7,7 @@ void func_0016CD10(f32);
 s32 func_00165DC0(char *, char *);
 s32 func_00109808(void *, s32, s32, s32);
 void func_0016CD20();
-void func_0016CBF8(V12 *, s32);
+void func_0016CBF8(V12 *);
 void func_0013E730(void *);
 void func_0016C060(s32, s32, s32, s32, s32, s32, s32, s32);
 void func_0013CB88();
@@ -27,7 +27,7 @@ void func_00240AC0(O40 *o) {
     func_0016CD20();
     if (o->f3C0 != 0) {
         l.v = o->v;
-        func_0016CBF8(&l.v, o->v.c);
+        func_0016CBF8(&l.v);
         func_0013E730(o->f460);
         func_0016C060(o->p24->fAC, o->p24->fB4, 0, o->p24->f0c, h, -1, -1, 0);
         func_0013CB88();
