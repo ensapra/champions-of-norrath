@@ -4,14 +4,13 @@ typedef struct
   s32 b;
 } __attribute__((packed, aligned(4))) P12;
 void *func_001441B8(s32);
-void func_00168A38(s32, P12 *, s16, void *, s32, void *, void *, void *, f32);
+void func_00168A38(s32, P12 *, s16, void *, s32, void *, void *, f32);
 void func_00149068(void *, void *, s32, s32, s32, s32, s32, s32, f32);
 void func_001EB258(u8 *o)
 {
   P12 a;
   u8 out[0x20];
   P12 b;
-  u8 *p;
   void *v;
   s16 ang;
   s32 x;
@@ -19,13 +18,14 @@ void func_001EB258(u8 *o)
   if (*((s32 *) (o + 0x3c0)))
   {
     s32 *t;
+    u8 *p = o + 0x10;
     a = *((P12 *) p);
     h = *((s32 *) ((*((u8 **) (o + 0x24))) + 0xc));
     x = *((u16 *) (o + 0x38));
     b = *((P12 *) p);
     x += -0x4001;
     ang = x;
-    func_00168A38(h, &b, ang, o + 0x120, 0, &a, out, o + 0x10, 1.0f);
+    func_00168A38(h, &b, ang, o + 0x120, 0, &a, out, 1.0f);
     v = func_001441B8(0x248);
     if (v)
     {

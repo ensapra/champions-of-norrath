@@ -23,14 +23,12 @@ s32 func_001004A8(void) {
         }
     }
     if (sel >= 0) {
-    D_004D7080[sel].flag = 0;
-    {s32 j = 0; if (D_004D7080[sel].idx[0] >= 0) {
-        s16 *base=(s16*)D_004D7080;u8 *dest=D_00487080;
-        loop: {
-            dest[base[sel*96+j+32] * 0x500] = 0;
-            j++;
-        } if(base[sel*96+j+32] >= 0) goto loop;
+        s32 j;
+        D_004D7080[sel].flag = 0;
+        for (j = 0; D_004D7080[sel].idx[j] >= 0; j++) {
+            D_00487080[D_004D7080[sel].idx[j] * 0x500] = 0;
+        }
+        return 1;
     }
-    } return 1;
-    } return 0;
+    return 0;
 }

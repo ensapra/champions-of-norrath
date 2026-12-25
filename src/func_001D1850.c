@@ -24,12 +24,14 @@ s32 func_001D1850(s32 a, s16 *out)
     if (func_001D3E88(r) == 0)
     {
       s32 t = func_00143A80(a, D_0046CD80, (unsigned short) 0);
-      if (inline_fn(t))
+      if (!inline_fn(t))
+      {
+        ovl_ntgui2_func_00191830(out, func_001671F8(t));
+      }
+      else
       {
         *out = 0;
-        return 0;
       }
-      ovl_ntgui2_func_00191830(out, func_001671F8(t));
       return 0;
     }
   }

@@ -3,7 +3,7 @@ s32 func_001D3E88(s32);
 void func_001A6760(s32, s32);
 s32 func_001671F8(const char *);
 void func_001C7600(s32, s32, s32, s32);
-void func_00143830(void *, s32);
+void func_00143830(void *);
 s32 func_00165DC0(const char *, const char *);
 s32 func_0024D308(s32, void *, f32);
 extern char D_004705D0[];
@@ -32,7 +32,7 @@ void func_00213058(Door *arg0, s32 arg1) {
     on = 1;
     arg0->unk58 = on;
     arg0->flags &= ~0x100000;
-    func_00143830(arg0, on);
+    func_00143830(arg0);
     func_0024D308(func_00165DC0(D_00485380, D_00470610), arg0, 1.0f);
     arg0->unk54 = D_004844A4;
 }

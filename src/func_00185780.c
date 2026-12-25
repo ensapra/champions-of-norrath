@@ -1,11 +1,14 @@
-typedef struct E { s32 v; s32 pad; } E;
+typedef struct E {
+    union { s32 v; s16 halves[2]; };
+    s32 pad;
+} E;
 extern E D_004CDAB0[];
 extern char D_004CDC08[];
 extern char D_004CDC10[];
 s32 func_00185888(void *, s32);
 s32 func_0019FDF8(void *, s32, s32);
-s16 func_001A1640(void *);
-void func_001A2850(void *, s32, s32);
+s32 func_001A1640(void *);
+s32 func_001A2850(const char *, ...);
 void func_001A3D78(void *, void *, void *);
 s32 func_001A444C(s32);
 

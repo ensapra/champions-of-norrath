@@ -32,10 +32,11 @@ void func_00150BE8(S150 *s)
   s32 x0 = s->c0 + s->a0;
   s32 w3 = s->a4 + s->a1;
   s32 x1 = s->c1 + s->a1;
-  s->r3 = w3 + x3;
-  s->r1 = x1 + s->b;
+  x1 += s->b;
   s->r0 = x0 + s->b;
+  s->r1 = x1;
   s->r2 = x2 + w2;
+  s->r3 = x3 + w3;
   func_0014BA50(s->c2, s->c3, s->c4, s->c5, &s->r0, &s->r1, &s->r2, &s->r3);
   if (s->r2 <= s->r0)
   {

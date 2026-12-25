@@ -1,10 +1,16 @@
-s32 *D_004868D4;
-s32 *D_004868D8;
-s32 *D_004868DC;
+typedef struct {
+  u32 : 6;
+  u32 tte : 1;
+  u32 : 25;
+} DmaChannel;
+
+DmaChannel *D_004868D4;
+DmaChannel *D_004868D8;
+DmaChannel *D_004868DC;
 s32 D_004868FC;
 s32 D_00486900;
 s32 D_00486904;
-s32 *func_002D2CA8(s32);
+DmaChannel *func_002D2CA8(s32);
 s32 FlushCache_2(s32);
 s32 AddDmacHandler_3(s32, void *, s32);
 s32 AddIntcHandler_3(s32, void *, s32);
@@ -14,14 +20,14 @@ extern void func_0015ED18(void);
 extern void func_0015FAC8(void);
 void func_0015F928(void)
 {
-  ;
-  *func_002D2CA8(0) |= 64;
+  D_004868D8 = func_002D2CA8(0);
+  D_004868D8->tte = 1;
   FlushCache_2(0);
   D_004868DC = func_002D2CA8(1);
-  *D_004868DC |= 64;
+  D_004868DC->tte = 1;
   FlushCache_2(0);
-  ;
-  *func_002D2CA8(2) &= ~64;
+  D_004868D4 = func_002D2CA8(2);
+  D_004868D4->tte = 0;
   FlushCache_2(0);
   D_004868FC = AddDmacHandler_3(0, func_0015ED18, 0);
   func_002D5CF8(0);

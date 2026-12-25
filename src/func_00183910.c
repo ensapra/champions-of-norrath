@@ -17,5 +17,5 @@ s32 func_00183910(Copy28 *src, s32 a1, s16 a2, s16 a3, s16 a4) {
     d->f_108 = D_00362798.w[6];
     d->s_d2 = 1;
     d->s_d4 = 0;
-    return func_00185630(&d->s_c2, a1, 1);
+    return func_00185630(&d->s_c2, a1);
 }

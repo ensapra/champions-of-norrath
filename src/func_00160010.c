@@ -1,4 +1,4 @@
-extern f32 D_0047FF44;
+extern const f32 D_0047FF44;
 extern f32 D_0047FF48;
 extern f32 D_0047FF4C;
 typedef struct { s32 pad[5]; s32 unk14; } Lnk_160010;
