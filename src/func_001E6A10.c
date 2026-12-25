@@ -11,7 +11,7 @@ typedef struct {
     Vec3p vel;
     s32 i60;
 } Obj;
-extern void func_001411F0(Obj *, Vec3p *, s32, s32);
+extern Obj *func_001411F0(Obj *, Vec3p *, s32, s32);
 extern void func_00143630(Obj *);
 extern void func_00143830(Obj *);
 extern u8 D_0044DB58[];

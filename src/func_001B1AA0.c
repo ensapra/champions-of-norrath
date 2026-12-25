@@ -23,7 +23,7 @@ extern Slot D_00408600[];
 extern u8 D_007CC5C8[];
 s32 D_00486A88;
 void func_00134F68(s32, void *, s32);
-void func_001A1C98();
+void func_001A1C98(s32);
 void func_001B01B0(s32, void *, s32);
 void func_001B1AA0(s32 id, s32 v)
 {
@@ -44,9 +44,10 @@ void func_001B1AA0(s32 id, s32 v)
   else
     if (v == s->f55D0)
   {
-    s->f5C1E = 0;
+    s->f55D0 = 0;
     s->f558C = 0;
- do { s->f55D0 = 0; func_001A1C98(); } while (0);
+    s->f5C1E = 0;
+    func_001A1C98(id);
     func_001B01B0(id, D_007CC5C8 + (id * 0x108), 0);
   }
 }

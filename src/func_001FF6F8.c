@@ -1,8 +1,8 @@
 typedef struct {
     s8 type;
-    s32 u4;
-    s32 u8;
-    s32 uC;
+    vs32 u4;
+    vs32 u8;
+    vs32 uC;
     u32 u10;
     s32 vt;
     s32 h18;

@@ -19,7 +19,10 @@ s32 func_0015BBE0(void *arg, s32 target) {
         else v = e->f1C;
         d = target - (b + v);
         if (d < 0) d = -d;
-        if (best < 0 || d < min) {
+        if (best < 0) {
+            min = d;
+            best = i;
+        } else if (d < min) {
             min = d;
             best = i;
         }

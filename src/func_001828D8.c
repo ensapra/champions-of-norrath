@@ -11,7 +11,7 @@ typedef struct { char hdr[0x400]; Entry1828 e[64]; } Mgr1828;
 extern Mgr1828 D_00780B00;
 extern s32 D_00484310;
 
-s16 func_001828D8(s32 a0, s32 a1, s32 a2, s32 a3, s32 a4, s32 a5, s32 a6, f32 f) {
+s16 func_001828D8(s32 a0, s32 a1, f32 f, s32 a2, s32 a3, s32 a4, s32 a5, s32 a6) {
     s32 i;
 
     for (i = 0; i < 64; i++) {
